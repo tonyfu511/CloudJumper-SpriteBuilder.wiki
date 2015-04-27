@@ -24,8 +24,8 @@ Add score label [done]
 
 **### Week 9 (04/21)**
 
-Adjust the cloud generation logic, and scrolling speed
+Adjust the cloud generation logic, and scrolling speed [done]
 
-Keep user data
+Keep user data [done]
 
-Add advanced feature
+Add advanced feature [done]
