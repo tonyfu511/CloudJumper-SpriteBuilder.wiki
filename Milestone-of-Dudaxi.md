@@ -15,10 +15,11 @@
 ## Week 8: Apr 7 - Apr 14
 	Add Letter to the scene [ √ ] 
 	Handle the collision [ √ ] 
-	Develop the random letter pop up[ Not yet ] 
-	Pitch[ √ ] 
+	Develop the random letter pop up[ √ ]
+	Pitch prepare[ √ ] 
 
 ## Week 9: Apr 14 - Apr 21
-	Adding the win/ lose pop up scene
-	Adding the option and about scene on the MainScene
-	Poster
+	Adding the win/ lose pop up scene[ √ ]
+	Adding the instruction and facebook button on the MainScene[ √ ]
+        Refine the random letter pop mechanism[ √ ]
+	Poster[ √ ]
